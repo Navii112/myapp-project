@@ -4,7 +4,7 @@ WORKDIR /app
 
 # 1. 프로젝트 루트를 기준으로 backend 폴더 전체를 복사합니다.
 # (그래야 소스코드뿐만 아니라 build.gradle, gradlew 등도 함께 복사되어 빌드가 가능합니다)
-COPY backend/ .
+COPY . .
 
 # 2. 윈도우 환경에서 넘어온 파일의 실행 권한 문제 방지
 RUN chmod +x ./gradlew
